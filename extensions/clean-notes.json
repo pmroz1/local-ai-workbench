@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "Clean notes",
+  "description": "Remove duplicate lines, then save the reviewed result as a Markdown note.",
+  "steps": [
+    {
+      "tool": "deduplicate"
+    },
+    {
+      "tool": "save_note"
+    }
+  ]
+}

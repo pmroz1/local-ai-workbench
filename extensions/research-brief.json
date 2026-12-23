@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": "Research brief",
+  "description": "Search the selected collection, draft a short cited answer locally and save a reviewed note.",
+  "steps": [
+    {
+      "tool": "search",
+      "query": "{{input}}"
+    },
+    {
+      "tool": "draft",
+      "instruction": "Use the supplied passages to answer the goal. Cite each fact with its source ID [S1], [S2], etc. Mention insufficient evidence."
+    },
+    {
+      "tool": "save_note"
+    }
+  ]
+}

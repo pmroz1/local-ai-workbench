@@ -1,0 +1,8 @@
+[package]
+name="workbench-hardware"
+version="0.1.0"
+edition="2024"
+
+[dependencies]
+sysinfo="0.37"
+nvml-wrapper="0.11"

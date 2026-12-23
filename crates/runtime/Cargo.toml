@@ -1,0 +1,9 @@
+[package]
+name="workbench-runtime"
+version="0.1.0"
+edition="2024"
+[dependencies]
+serde.workspace=true
+anyhow.workspace=true
+workbench-core={path="../core"}
+serde_json.workspace=true

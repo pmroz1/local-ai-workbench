@@ -1,0 +1,21 @@
+{
+  "1": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 384,
+      "batch_size": 1,
+      "color": 3238578
+    }
+  },
+  "2": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "filename_prefix": "WorkbenchDiagnostic"
+    }
+  }
+}
